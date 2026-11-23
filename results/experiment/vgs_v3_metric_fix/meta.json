@@ -1,0 +1,27 @@
+{
+  "tag": "vgs_v3_metric_fix",
+  "created": "2026-11-28T22:02:39.733185+00:00",
+  "source_raw": "results/experiment/vgs_v2_contentful/raw.json",
+  "ns": [100, 500, 1000],
+  "budgets": [40, 80],
+  "seeds": [42, 43, 44],
+  "policies": [
+    "sliding_window",
+    "sparse_retrieval",
+    "extractive_importance",
+    "versioned_greedy",
+    "sparse_latest"
+  ],
+  "scenarios": ["old_fact", "recent_fact", "update", "duplicates", "mixed"],
+  "n_raw_rows": 450,
+  "n_experimental_combinations": 450,
+  "metrics_changed_runs": 0,
+  "recompute_mode": "selected_ids + regenerated dialogues; timing/memory preserved from vgs_v2_contentful",
+  "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "platform": "macOS-26.6.2-x86_64-i386-64bit-Mach-O",
+  "cpu": "Intel(R) Core(TM) i9-9980HK CPU @ 2.40GHz",
+  "ram_bytes": 68719476736,
+  "timing": "perf_counter without tracemalloc",
+  "memory": "tracemalloc peak in separate run",
+  "versioning": "latest_contentful"
+}
